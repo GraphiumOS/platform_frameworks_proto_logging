@@ -207,4 +207,6 @@ enum AppOpEnum {
     APP_OP_MANAGE_CONTACTS = 180;
     APP_OP_MANAGE_ASSISTANT_AUDIO = 181;
     APP_OP_START_ACTIVITIES_ON_LOGIN_SCREEN = 182;
+    // GraphiumOS: use of sensors protected by the Sensors (OTHER_SENSORS) permission
+    APP_OP_OTHER_SENSORS = 183;
 }
